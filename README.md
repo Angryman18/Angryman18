@@ -1,6 +1,6 @@
 ### 🙋‍♂️ Hi There! I'm Shyam Mahanta
 
-![profile_views_counter](https://profile-views.engine-app.com/api/angryman18)
+![Profile Views](https://git-spot.vercel.app/api/angryman18?style=banner)
 
 <h3>My Skills are based on</h3>
 <p>
